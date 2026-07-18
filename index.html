@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Onam Dress Code Poll — Vote for the Colour</title>
+<meta name="description" content="Vote for your favourite Onam group dress code colour: Navy Blue, Peacock Blue, Cherry Red, Lavender, Emerald Green or Sunset Orange." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="pookalam-bg" aria-hidden="true"></div>
+
+<header class="hero">
+  <p class="eyebrow">ഓണം &nbsp;·&nbsp; group dress code</p>
+  <h1>Which colour wins<br/>this Onam?</h1>
+  <p class="hero-sub">Six squads, six colours. Look at the reference photos, cast one vote,
+    and watch the pookalam fill in with everyone's picks — live.</p>
+  <div class="hero-total">
+    <span id="totalVotes">0</span>
+    <span class="hero-total-label">votes so far</span>
+  </div>
+</header>
+
+<main>
+  <section class="ballot" aria-label="Vote for a colour">
+    <div class="ballot-grid" id="ballotGrid"><!-- cards injected by script.js --></div>
+  </section>
+
+  <section class="results" aria-label="Live results">
+    <div class="results-inner">
+      <div class="results-chart">
+        <svg id="pookalamChart" viewBox="0 0 320 320" role="img" aria-labelledby="chartTitle">
+          <title id="chartTitle">Live vote share by colour</title>
+        </svg>
+        <div class="chart-center">
+          <span id="chartTotal">0</span>
+          <small>total votes</small>
+        </div>
+      </div>
+      <ol class="results-list" id="resultsList"><!-- injected by script.js --></ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Made for Onam 2026. One vote per device — refresh anytime to see the count update.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
